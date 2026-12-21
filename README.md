@@ -18,7 +18,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Home Service**](https://github.com/Samandar-dev-hack/home-servece) · [live](https://homeservice.93-127-160-253.sslip.io) | Book an electrician or plumber to your home in Tashkent. Three roles (client, master, admin), order photos, price set by the server, 6 languages, light/dark theme. Runs on my VPS with nightly auto-update, health check and automatic rollback; Android app via Trusted Web Activity | NestJS · Prisma · PostgreSQL · React · Vite · Tailwind |
+| [**Home Service**](https://github.com/Samandar-dev-hack/home-service) · [live](https://homeservice.93-127-160-253.sslip.io) | Book an electrician or plumber to your home in Tashkent. Three roles (client, master, admin), order photos, price set by the server, 6 languages, light/dark theme. Runs on my VPS with nightly auto-update, health check and automatic rollback; Android app via Trusted Web Activity | NestJS · Prisma · PostgreSQL · React · Vite · Tailwind |
 | [**Abays by Barno**](https://github.com/Samandar-dev-hack/barno-abay) | Online store for an abaya brand: catalog, colour and size choice, cart and ordering, Telegram alerts for new orders, and an admin panel the owner runs from a phone — including AI that turns a phone snapshot into a clean product photo | Next.js · React · Supabase · Tailwind · Vitest |
 | [**Claude skills**](https://github.com/Samandar-dev-hack/claude-skills) | My Claude Code skills: a frontend standard (WCAG 2.2 AA, Core Web Vitals, OWASP) and project-specific UI guides, plus curated open-source skills kept with their licenses | Markdown · Python |
 
